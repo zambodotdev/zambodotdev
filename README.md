@@ -11,7 +11,7 @@
 
 **The verifiable work layer for AI.** Solo-built by Brennan Zambo, who created agent execution receipts: Zambo is the origin product, AER-1 the defining standard.
 
-Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap up a session in one AI, continue it in any other with a code, and picking up is always free. One MCP endpoint gives your AI memory and continuity across AIs, 153 tools (37 on the default surface), and a verifiable receipt for every job.
+Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap up a session in one AI, continue it in any other with a code, and picking up is always free. One MCP endpoint gives your AI memory and continuity across AIs, 153 tools, and a verifiable receipt for every job.
 
 **Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Run the tools free, every tool free once a day: https://zambo.dev/add/?ref=gh-profile 3. Wrap a finished job into a handover, one free a day: https://zambo.dev/handover/ 4. Need more today? Day Pass, $0.99 unlimited for 24 hours: https://zambo.dev/day-pass/
 
