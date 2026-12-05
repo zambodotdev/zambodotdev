@@ -13,7 +13,7 @@
 
 Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap up a session in one AI, continue it in any other with a code, and picking up is always free. One MCP endpoint gives your AI memory and continuity across AIs, 153 tools, and a verifiable receipt for every job.
 
-**Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Start the 72-hour free trial (verify an email, receive a private access key, no card, no account): https://zambo.dev/add/?ref=gh-profile 3. Wrap a finished job into a handover: https://zambo.dev/handover/ (pickup is always free) 4. After the trial: Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
+**Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Start the 72-hour free trial (verify an email, receive a private access key, no card, no account): https://zambo.dev/pricing/#free-trial 3. Wrap a finished job into a handover: https://zambo.dev/handover/ (pickup is always free) 4. After the trial: Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
 
 - **HANDOVER, the flagship:** hand work between AIs as one link, with the full record attached: https://zambo.dev/handover/
 - **Swarms:** continuity is per caller, so agents pass work only through handovers, one verified receipt per hop: https://zambo.dev/handover/
