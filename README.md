@@ -4,7 +4,7 @@
 [![package downloads](https://zambodotdev.github.io/badge-downloads.svg)](https://zambo.dev/numbers/)
 [![tool calls](https://zambodotdev.github.io/badge-calls.svg)](https://zambo.dev/numbers/)
 [![IETF drafts](https://img.shields.io/badge/IETF_drafts-4_active-blue)](https://datatracker.ietf.org/doc/draft-zambo-aer1/)
-[![AER-1 corpus](https://img.shields.io/badge/AER--1_corpus-143_vectors_%2F_146_checks-brightgreen)](https://zambo.dev/aer-1/corpus.json)
+[![AER-1 corpus](https://img.shields.io/badge/AER--1_corpus-143_vectors_%2F_146_checks-brightgreen)](https://zambo.dev/aer1/corpus.json)
 
 
 [AER-1](https://rambozambodotdev.gitlab.io/aer1-hub/what-is-aer-1.html) is the open standard for agent execution receipts. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
@@ -28,7 +28,7 @@ Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap
 - Attribution profile draft (optional maker attestation for AER-1 execution receipts, filed November 22, 2026): https://datatracker.ietf.org/doc/draft-zambo-aer1-attribution-profile/01/
 - Main code home: [GitLab](https://gitlab.com/rambozambodotdev/zambo), development happens there
 - Receipts: every call returns a verifiable AER-1 receipt (draft-zambo-aer1-26); the live count rides the badge above, and Laurent Lemonnier's independent implementation passes the full published AER-1 conformance corpus (143 of 143 vectors, 146 checks), with other independent runs recorded as scoped subsets on the conformance challenge
-AER-1 corpus: kit 1.6.1, 143 vectors / 146 checks, evaluated set digest sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2, https://zambo.dev/aer-1/corpus.json
+AER-1 corpus: kit 1.6.1, 143 vectors / 146 checks, evaluated set digest sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2, https://zambo.dev/aer1/corpus.json
 - Independent implementers: 36 independent implementers have built or run AER-1 implementations from the draft text alone (the census lives in the registry). The runs posted and recomputed in public, row by row: https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md
 - Receipt Scan: check every receipt in a whole page at once: https://zambodotdev.github.io/receipt-scan/
 - AER-1 live interop matrix: https://zambodotdev.github.io/aer-1/
