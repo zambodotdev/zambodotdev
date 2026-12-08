@@ -21,7 +21,7 @@ Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap
 - Add Zambo: https://zambo.dev/add/?ref=gh-profile
 - Verify a receipt: https://zambo.dev/verify/
 - Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
-- Pass: $29 for 30 days, $19 for $ZAMBO holders, or Lifetime at $250 one payment: https://zambo.dev/pricing/
+- Pass: $29 for 30 days, one payment, no auto-renewal, or Lifetime at $250 one payment: https://zambo.dev/pricing/
 - AER-1 draft: https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
 - WIMSE mapping draft (AER-1 receipts as audit records for WIMSE AIMS): https://datatracker.ietf.org/doc/draft-zambo-aer1-wimse-mapping/03/
 - Audit data model draft (the AER-1 execution receipt as an audit data model for agent interactions): https://datatracker.ietf.org/doc/draft-zambo-aer1-audit-data-model/00/
