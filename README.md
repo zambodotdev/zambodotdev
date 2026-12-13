@@ -19,6 +19,7 @@ Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap
 - **Swarms:** continuity is per caller, so agents pass work only through handovers, one verified receipt per hop: https://zambo.dev/handover/
 - **Live proof, check it yourself:** a worked example minted Nov 19, 2026: five receipts (BTC, ETH, SOL prices, one honest failure, one zero-result search) wrapped into one handover. Start at the BTC receipt https://zambo.dev/run/e53423b0-1de0-44da-b862-19e0eed7fb68 and the handover it feeds https://zambo.dev/handover/97c9ef52-d3bd-44b3-bfeb-7f5886572f7f. The live stream, counted in real time: https://zambo.dev/numbers/
 - Add Zambo: https://zambo.dev/add/?ref=gh-profile
+- **Learn it hands-on, free:** a third-party starter lesson walks a full agency site check and client handover, built from our own docs: https://ynteractive.com/content/zambo-web-agency-site-check-client-handover (Stepthrough, by Robert Breen)
 - Verify a receipt: https://zambo.dev/verify/
 - Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
 - Pass: $29 for 30 days, one payment, no auto-renewal, or Lifetime at $250 one payment: https://zambo.dev/pricing/
