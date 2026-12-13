@@ -23,6 +23,7 @@ Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap
 - Verify a receipt: https://zambo.dev/verify/
 - Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
 - Pass: $29 for 30 days, one payment, no auto-renewal, or Lifetime at $250 one payment: https://zambo.dev/pricing/
+- Pilot: $149 entry, credited toward the $999 full Pilot within 30 days: https://zambo.dev/pilot/
 - AER-1 draft: https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
 - WIMSE mapping draft (AER-1 receipts as audit records for WIMSE AIMS): https://datatracker.ietf.org/doc/draft-zambo-aer1-wimse-mapping/03/
 - Audit data model draft (the AER-1 execution receipt as an audit data model for agent interactions): https://datatracker.ietf.org/doc/draft-zambo-aer1-audit-data-model/00/
@@ -30,7 +31,7 @@ Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap
 - Main code home: [GitLab](https://gitlab.com/rambozambodotdev/zambo), development happens there
 - Receipts: every call returns a verifiable AER-1 receipt (draft-zambo-aer1-26); the live count rides the badge above, and Laurent Lemonnier's independent implementation passes the full published AER-1 conformance corpus (143 of 143 vectors, 146 checks on kit 1.6.1), with other independent runs recorded as scoped subsets on the conformance challenge
 AER-1 corpus: kit 1.6.2, 144 vectors / 147 checks, evaluated set digest sha256:90adb2fa49d6c5552c3884b18b34f66d1a00ec31414e551c5b7357276903b05d, https://zambo.dev/aer1/corpus.json
-- Independent implementers have built or run AER-1 implementations from the draft text alone (the census lives in the registry). The runs posted and recomputed in public, row by row: https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md
+- 50+ independent implementers have built or run AER-1 implementations from the draft text alone (the census lives in the registry). The runs posted and recomputed in public, row by row: https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md
 - Receipt Scan: check every receipt in a whole page at once: https://zambodotdev.github.io/receipt-scan/
 - AER-1 live interop matrix: https://zambodotdev.github.io/aer-1/
 - Community: r/agentreceipts (proof of AI work, checked in public) and r/AER1Standard (the AER-1 standard, in the open): https://www.reddit.com/r/agentreceipts/ · https://www.reddit.com/r/AER1Standard/
