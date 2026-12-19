@@ -4,7 +4,7 @@
 [![package downloads](https://zambodotdev.github.io/badge-downloads.svg)](https://zambo.dev/numbers/)
 [![tool calls](https://zambodotdev.github.io/badge-calls.svg)](https://zambo.dev/numbers/)
 [![IETF drafts](https://img.shields.io/badge/IETF_drafts-4_active-blue)](https://datatracker.ietf.org/doc/draft-zambo-aer1/)
-[![AER-1 corpus](https://img.shields.io/badge/AER--1_corpus-144_vectors_%2F_147_checks-brightgreen)](https://zambo.dev/aer1/corpus.json)
+[![AER-1 corpus](https://zambodotdev.github.io/badge-corpus.svg)](https://zambo.dev/aer1/corpus.json)
 
 
 [AER-1](https://rambozambodotdev.gitlab.io/aer1-hub/what-is-aer-1.html) is the open standard for agent execution receipts. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
