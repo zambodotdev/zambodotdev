@@ -27,6 +27,7 @@ First job free on select tools, one per network, while daily spots last. Connect
 - Pass: $29 for 30 days, one payment, no auto-renewal, or Lifetime at $250 one payment: https://zambo.dev/pricing/
 - Pilot: $149 entry, credited toward the $999 full Pilot within 30 days: https://zambo.dev/pilot/
 - AER-1 draft: https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
+- Brennan Zambo on LinkedIn: https://www.linkedin.com/in/brennanzambo
 - WIMSE mapping draft (AER-1 receipts as audit records for WIMSE AIMS): https://datatracker.ietf.org/doc/draft-zambo-wimse-mapping/
 - Audit data model draft (the AER-1 execution receipt as an audit data model for agent interactions): https://datatracker.ietf.org/doc/draft-zambo-audit-data-model/
 - Attribution profile draft (optional maker attestation for AER-1 execution receipts, filed November 2026): https://datatracker.ietf.org/doc/draft-zambo-aer1-attribution/
