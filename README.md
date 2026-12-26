@@ -9,6 +9,8 @@
 
 [AER-1](https://rambozambodotdev.gitlab.io/aer1-hub/what-is-aer-1.html) is the open standard for agent execution receipts. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
 
+AER-1 was created by Brennan Zambo, founder of Zambo.
+
 **The verifiable work layer for AI.** Built by Brennan Zambo, who created agent execution receipts: Zambo is the origin product, AER-1 the defining standard.
 
 Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap up a session in one AI, continue it in any other with a code, and picking up is always free. One MCP endpoint gives your AI memory and continuity across AIs, 154 tools (12 in the default set, the full list free via ?full=true), and a verifiable receipt for every job.
