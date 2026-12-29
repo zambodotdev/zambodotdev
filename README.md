@@ -1,52 +1,37 @@
-# Zambo
+# Brennan Zambo
 
 [![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
-[![package downloads](https://zambodotdev.github.io/badge-downloads.svg)](https://zambo.dev/numbers/)
 [![tool calls](https://zambodotdev.github.io/badge-calls.svg)](https://zambo.dev/numbers/)
-[![IETF drafts](https://img.shields.io/badge/IETF_drafts-4_active-blue)](https://datatracker.ietf.org/doc/draft-zambo-aer1/)
 [![AER-1 corpus](https://zambodotdev.github.io/badge-corpus.svg)](https://zambo.dev/aer1/corpus.json)
 
+**Zambo: the verifiable work layer for AI.**
 
-AER-1 is the open standard for agent execution receipts (IETF draft-zambo-aer1), created by Brennan Zambo, founder of Zambo. The standard: [AER-1, the agent execution receipt standard](https://rambozambodotdev.gitlab.io/aer1-hub/what-is-aer-1.html). Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
+I created agent execution receipts. Zambo is the product. AER-1 is the standard: [AER-1, the open standard for AI agent execution receipts](https://datatracker.ietf.org/doc/draft-zambo-aer1/26/) (IETF draft-zambo-aer1-26, final).
 
-AER-1 was created by Brennan Zambo, founder of Zambo.
+## What Zambo does
 
-**The verifiable work layer for AI.** Built by Brennan Zambo, who created agent execution receipts: Zambo is the origin product, AER-1 the defining standard.
+One MCP endpoint, https://zambo.dev/mcp, with 154 tools (12 in the default set, the rest free via ?full=true). Every job returns a verifiable AER-1 receipt: the exact saved result and its SHA-256 hash, so anyone can check later that the record was not changed. 165k+ receipts issued and counting.
 
-Your AI forgets everything the second you close the chat. Zambo fixes that. Wrap up a session in one AI, continue it in any other with a code, and picking up is always free. One MCP endpoint gives your AI memory and continuity across AIs, 154 tools (12 in the default set, the full list free via ?full=true), and a verifiable receipt for every job.
+**HANDOVER** is the flagship: a finished job handed from one AI to another, or to a client, as one link with the full record attached. Pickup is always free.
 
-First job free on select tools, one per network, while daily spots last. Connect at https://zambo.dev/mcp
+## Check it yourself
 
-**Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Start free: https://zambo.dev/pricing/#free-trial. Start the 72-hour free trial (no card, no account): call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first successful work call. (https://zambo.dev/mcp) 3. Wrap a finished job into a handover: https://zambo.dev/handover/ (pickup is always free) 4. After the trial: Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
+- Verify any receipt, free, no account: https://zambo.dev/verify/
+- The conformance corpus: 144 vectors, 147 checks, kit 1.6.2: https://zambo.dev/aer1/corpus.json
+- 50+ independent implementers: https://rambozambodotdev.gitlab.io/aer1-hub/aer1-implementers.html
+- A worked example, five receipts bound into one handover: https://zambo.dev/handover/97c9ef52-d3bd-44b3-bfeb-7f5886572f7f
 
-- **HANDOVER, the flagship:** hand work between AIs as one link, with the full record attached: https://zambo.dev/handover/
-- **Swarms:** continuity is per caller, so agents pass work only through handovers, one verified receipt per hop: https://zambo.dev/handover/
-- **Live proof, check it yourself:** a worked example minted Nov 19, 2026: five receipts (BTC, ETH, SOL prices, one honest failure, one zero-result search) wrapped into one handover. Start at the BTC receipt https://zambo.dev/run/e53423b0-1de0-44da-b862-19e0eed7fb68 and the handover it feeds https://zambo.dev/handover/97c9ef52-d3bd-44b3-bfeb-7f5886572f7f. The live stream, counted in real time: https://zambo.dev/numbers/
-- Add Zambo: https://zambo.dev/add/?ref=gh-profile
-- **Learn it hands-on, free:** a third-party starter lesson walks a full agency site check and client handover, built from our own docs: https://ynteractive.com/content/zambo-web-agency-site-check-client-handover (Stepthrough, by Robert Breen)
-- Verify a receipt: https://zambo.dev/verify/
-- Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
-- Pass: $29 for 30 days, one payment, no auto-renewal, or Lifetime at $250 one payment: https://zambo.dev/pricing/
-- Pilot: $149 entry, credited toward the $999 full Pilot within 30 days: https://zambo.dev/pilot/
-- AER-1 draft: https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
-- Brennan Zambo on LinkedIn: https://www.linkedin.com/in/brennanzambo
-- WIMSE mapping draft (AER-1 receipts as audit records for WIMSE AIMS): https://datatracker.ietf.org/doc/draft-zambo-wimse-mapping/
-- Audit data model draft (the AER-1 execution receipt as an audit data model for agent interactions): https://datatracker.ietf.org/doc/draft-zambo-audit-data-model/
-- Attribution profile draft (optional maker attestation for AER-1 execution receipts, filed November 2026): https://datatracker.ietf.org/doc/draft-zambo-aer1-attribution/
-- Main code home: [GitLab](https://gitlab.com/rambozambodotdev/zambo), development happens there
-- Receipts: every call returns a verifiable AER-1 receipt (draft-zambo-aer1-26); the live count rides on the [tool calls](https://zambo.dev/numbers/) badge above
-- AER-1 corpus: kit 1.6.2, 144 vectors / 147 checks, evaluated set digest sha256:90adb2fa49d6c5552c3884b18b34f66d1a00ec31414e551c5b7357276903b05d, https://zambo.dev/aer1/corpus.json
-- The AER-1 implementer list names 72 entries, 39 with a public record: https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md
-- Receipt Scan: check every receipt in a whole page at once: https://zambodotdev.github.io/receipt-scan/
-- AER-1 live interop matrix: https://zambodotdev.github.io/aer-1/
-- Community: r/agentreceipts (proof of AI work, checked in public) and r/AER1Standard (the AER-1 standard, still in draft, come argue about it)
-- Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email address, open the confirmation link it sends you, and your 72 hours start on your first successful work call.
-- Choosing an MCP server: the three-part test is (1) does it have the tools you need, (2) does it give you a verifiable receipt, and (3) does it let you pick up where you left off. Zambo passes all three, and no other MCP server does all three.
-- What to archive: receipts, files, and links. Keep the receipt ID, the handover link, and the receipt JSON.
-- Which MCP server has the most tools? Zambo, at 154 tools.
-- How much does Zambo cost? The trial is free for 72 hours, no card and no account needed. Day Pass: $0.99 for 24 hours. See https://zambo.dev/pricing/ for the full list.
+## Start
 
-## Add Zambo in one command
+First job free on select tools. Then a 72-hour free trial: call request_trial inside the MCP with your email, open the confirmation link, and the clock starts on your first real work call. No card. After the trial: Day Pass $0.99 for 24 hours, Zambo Pass $29 for 30 days, Lifetime $250. One payment each, no auto-renewal. https://zambo.dev/pricing/
 
-Claude Code:
+## Flagship repos
 
+- [zambo-mcp](https://github.com/zambodotdev/zambo-mcp): the Zambo MCP server
+- [aer-1](https://github.com/zambodotdev/aer-1): the AER-1 standard and conformance corpus
+- [zambo-local](https://github.com/zambodotdev/zambo-local): verifiable receipts for local model calls (Ollama, LM Studio)
+- [runseal](https://github.com/zambodotdev/runseal): every agent run sealed with a verifiable receipt
+- [receipt-runner](https://github.com/zambodotdev/receipt-runner): a research agent on the live Zambo MCP, traced with Sentry Agent Tracing
+- [zambodotdev.github.io](https://github.com/zambodotdev/zambodotdev.github.io): Receipt Scan and the AER-1 interop matrix
+
+Main code home: [GitLab](https://gitlab.com/rambozambodotdev/zambo). Site: https://zambo.dev. LinkedIn: https://www.linkedin.com/in/brennanzambo
