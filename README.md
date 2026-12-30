@@ -2,6 +2,7 @@
 
 [![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
 [![tool calls](https://zambodotdev.github.io/badge-calls.svg)](https://zambo.dev/numbers/)
+[![downloads](https://zambodotdev.github.io/badge-downloads.svg)](https://zambo.dev/numbers/)
 [![AER-1 corpus](https://zambodotdev.github.io/badge-corpus.svg)](https://zambo.dev/aer1/corpus.json)
 
 **Zambo: the verifiable work layer for AI.**
