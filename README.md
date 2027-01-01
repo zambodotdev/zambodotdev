@@ -11,7 +11,7 @@ I created agent execution receipts. Zambo is the product. AER-1 is the standard:
 
 ## What Zambo does
 
-One MCP endpoint, https://zambo.dev/mcp, with 154 tools (14 in the default set, the rest free via ?full=true). Every job returns a verifiable AER-1 receipt: the exact saved result and its SHA-256 hash, so anyone can check later that the record was not changed. 165k+ receipts issued and counting.
+One MCP endpoint, https://zambo.dev/mcp, with 154 tools (24 in the default set, the rest free via ?full=true). Every job returns a verifiable AER-1 receipt: the exact saved result and its SHA-256 hash, so anyone can check later that the record was not changed. 165k+ receipts issued and counting.
 
 **HANDOVER** is the flagship: a finished job handed from one AI to another, or to a client, as one link with the full record attached. Pickup is always free.
 
@@ -19,7 +19,7 @@ One MCP endpoint, https://zambo.dev/mcp, with 154 tools (14 in the default set, 
 
 - Verify any receipt, free, no account: https://zambo.dev/verify/
 - The conformance corpus: 144 vectors, 147 checks, kit 1.6.2: https://zambo.dev/aer1/corpus.json
-- 50+ independent implementers: https://rambozambodotdev.gitlab.io/aer1-hub/aer1-implementers.html
+- 73 implementations on record, 40 with a public record: https://rambozambodotdev.gitlab.io/aer1-hub/aer1-implementers.html
 - A worked example, five receipts bound into one handover: https://zambo.dev/handover/97c9ef52-d3bd-44b3-bfeb-7f5886572f7f
 
 ## Start
